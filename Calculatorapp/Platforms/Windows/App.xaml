@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculatorapp.App">
+
+    <Application.Resources>
+        <!-- Base round button -->
+        <Style x:Key="BtnRound" TargetType="Button">
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="CornerRadius" Value="100"/>
+            <!-- Full circle -->
+            <Setter Property="HeightRequest" Value="85"/>
+            <Setter Property="WidthRequest" Value="85"/>
+            <Setter Property="BackgroundColor" Value="#333333"/>
+            <Setter Property="TextColor" Value="White"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="Shadow">
+                <Setter.Value>
+                    <Shadow Brush="#000000" Opacity="0.3" Radius="8" Offset="2,4"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Wide zero button -->
+        <Style x:Key="BtnWide" TargetType="Button" BasedOn="{StaticResource BtnRound}">
+            <Setter Property="CornerRadius" Value="50"/>
+            <Setter Property="WidthRequest" Value="190"/>
+            <Setter Property="HorizontalOptions" Value="StartAndExpand"/>
+        </Style>
+
+        <!-- Operator buttons (+, -, ×, ÷, =) -->
+        <Style x:Key="BtnOperator" TargetType="Button" BasedOn="{StaticResource BtnRound}">
+            <Setter Property="BackgroundColor" Value="#FF9500"/>
+            <Setter Property="TextColor" Value="White"/>
+        </Style>
+
+        <!-- Function buttons (C, +/-, %) -->
+        <Style x:Key="BtnFunction" TargetType="Button" BasedOn="{StaticResource BtnRound}">
+            <Setter Property="BackgroundColor" Value="#A5A5A5"/>
+            <Setter Property="TextColor" Value="Black"/>
+        </Style>
+
+        <!-- Equals button -->
+        <Style x:Key="BtnEqual" TargetType="Button" BasedOn="{StaticResource BtnOperator}">
+            <Setter Property="BackgroundColor" Value="#FF9500"/>
+        </Style>
+    </Application.Resources>
+</Application>
